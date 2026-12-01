@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" version="ntx:1.1">
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:gml="http://www.opengis.net/gml/3.2" version="ntx:2.0">
     <PublicationTimestamp>2024-01-17T15:13:00Z</PublicationTimestamp>
     <ParticipantRef>ARR</ParticipantRef>
     <Description>Voorbeeld-export voor flexRRReis Rijssen-Holten</Description>

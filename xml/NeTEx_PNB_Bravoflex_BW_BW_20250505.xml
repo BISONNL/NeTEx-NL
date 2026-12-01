@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PublicationDelivery version="ntx:1.1" xmlns="http://www.netex.org.uk/netex" xmlns:ns2="http://www.opengis.net/gml/3.2">
+<PublicationDelivery version="ntx:2.0" xmlns="http://www.netex.org.uk/netex" xmlns:ns2="http://www.opengis.net/gml/3.2">
     <PublicationTimestamp>2025-05-05T13:15:06.015Z</PublicationTimestamp>
     <ParticipantRef>PNB</ParticipantRef>
     <Description>Export flex-aanbod</Description>

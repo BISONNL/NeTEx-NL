@@ -15,7 +15,7 @@
 <!--   v20221202  (jan.2025)  versienummer NL NeTEx Profiel naar v9.3.0                -->
 <!--   v20250725  (jan.2025)  versienummer NL NeTEx Profiel naar v9.4.1                -->
 <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="ntx:1.1">
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="ntx:2.0">
 	<PublicationTimestamp>2021-11-23T14:30:00</PublicationTimestamp>
 	<ParticipantRef>BISON</ParticipantRef>
 	<Description>Export van de door BISON voorgedefinieerde gegevens t.b.v. het NL NeTEx Profiel.</Description>

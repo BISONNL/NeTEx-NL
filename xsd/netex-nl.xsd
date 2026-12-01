@@ -681,7 +681,7 @@
 			<xsd:element name="Description" type="MultilingualString" minOccurs="0"/>
 			<xsd:element name="dataObjects" type="dataObjects"/>
 		</xsd:sequence>
-		<xsd:attribute name="version" type="xsd:NMTOKEN" use="required" fixed="ntx:1.1" form="unqualified">
+		<xsd:attribute name="version" type="xsd:NMTOKEN" use="required" fixed="ntx:2.0" form="unqualified">
 			<xsd:annotation>
 				<xsd:documentation>De versie van de NeTEx standaard waarop het NL Profiel is gebaseerd</xsd:documentation>
 			</xsd:annotation>
