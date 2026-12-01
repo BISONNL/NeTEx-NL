@@ -92,7 +92,7 @@
 	<xsd:complexType name="TypeOfFrameRefStructure-bison-enums">
 		<xsd:complexContent>
 			<xsd:restriction base="TypeOfFrameRefStructure">
-				<xsd:attribute name="version" type="VersionIdType" use="required" fixed="&bisonversion;" form="unqualified"/>
+				<xsd:attribute name="versionRef" type="VersionIdType" use="required" fixed="&bisonversion;" form="unqualified"/>
 				<xsd:attribute name="ref" type="BisonTypeOfCompositeFrame" use="required" fixed="NL:BISON:TypeOfFrame:NL_BISON_ENUMS" form="unqualified"/>
 			</xsd:restriction>
 		</xsd:complexContent>
