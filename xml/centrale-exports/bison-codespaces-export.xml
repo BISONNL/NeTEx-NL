@@ -5,7 +5,7 @@
     <dataObjects>
         <CompositeFrame id="NL:BISON:CompositeFrame:PredefinedCodespaces" modification="new" version="2">
             <Description>De door BISON vastgestelde domeinen. Desgewenst kan men de relevante Codespaces ongewijzigd(!) overnemen in een gegevenslevering conform het NL dienstregeling Profiel. Aanvraag van nieuwe domeinen gaat via het reguliere BISON wijzigingstraject!</Description>
-            <TypeOfFrameRef version="9.4.0" ref="NL:BISON:TypeOfFrame:NL_CODESPACES"/>
+            <TypeOfFrameRef version="9.4.1" ref="NL:BISON:TypeOfFrame:NL_CODESPACES"/>
             <codespaces>
                 <Codespace id="NL:BISON:Codespace:NWL">
                     <Xmlns>NWL</Xmlns>

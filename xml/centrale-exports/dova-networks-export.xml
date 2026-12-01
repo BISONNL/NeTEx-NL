@@ -4,7 +4,7 @@
     <ParticipantRef>NL:DOVA</ParticipantRef>
     <dataObjects>
         <CompositeFrame id="NL:DOVA:CompositeFrame:Concessions" modification="new" version="20250725">
-            <TypeOfFrameRef version="9.4.0" ref="NL:BISON:TypeOfFrame:NL_TT_BASELINE"/>
+            <TypeOfFrameRef version="9.4.1" ref="NL:BISON:TypeOfFrame:NL_TT_BASELINE"/>
             <FrameDefaults>
                 <DefaultCodespaceRef ref="NL:BISON:Codespace:DOVA"/>
                 <DefaultLocale>
@@ -18,7 +18,7 @@
             <frames>
                 <GeneralFrame id="NL:DOVA:GeneralFrame:Concessions" version="20250725">
                     <Description>Voor elke concessie is er een Network en een TransportAdministrativeZone element. Bij een lijnconcessie bevat de TransportAdministrativeZone geen geometrie informatie.</Description>
-                    <TypeOfFrameRef version="9.4.0" ref="NL:BISON:TypeOfFrame:NL_NetworkList"/>
+                    <TypeOfFrameRef version="9.4.1" ref="NL:BISON:TypeOfFrame:NL_NetworkList"/>
                     <members>
                         <Network id="NL:DOVA:Network:NC" version="any" status="active">
                             <ValidBetween>

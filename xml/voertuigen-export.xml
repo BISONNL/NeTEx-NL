@@ -7,7 +7,7 @@
     <Description>EBS voertuigen export</Description>
     <dataObjects>
         <CompositeFrame id="NL:EBS:CompositeFrame:VehicleExport" version="20240308">
-            <TypeOfFrameRef ref="NL:BISON:TypeOfFrame:NL_VEHICLES" version="9.4.0"/>
+            <TypeOfFrameRef ref="NL:BISON:TypeOfFrame:NL_VEHICLES" version="9.4.1"/>
             <FrameDefaults>
                 <DefaultCodespaceRef ref="NL:BISON:Codespace:EBS"/>
                 <DefaultDataSourceRef version="20240308" ref="NL:EBS:DataSource:EBS"/>
@@ -16,7 +16,7 @@
             <frames>
                 <ResourceFrame id="NL:EBS:ResourceFrame:1" version="20240308">
                     <!-- Dit is een voertuigenexport, dus TypeOfFrameRef is NL_VEH_RESOURCE. -->
-                    <TypeOfFrameRef version="9.4.0" ref="NL:BISON:TypeOfFrame:NL_VEH_RESOURCE"/>
+                    <TypeOfFrameRef version="9.4.1" ref="NL:BISON:TypeOfFrame:NL_VEH_RESOURCE"/>
                     <!-- EBS is de gegevensbron -->
                     <dataSources>
                         <DataSource id="NL:EBS:DataSource:EBS" modification="new" version="20240308">
